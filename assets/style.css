@@ -18,8 +18,11 @@ img.preload {display: none;}
     src:local('Menlo'),url(https://fonts.cdnfonts.com/s/13494/Menlo-Regular.woff) format('woff')}
 
 body {
-	font-family: 'Menlo', monospace, sans-serif;
+	font-family: 'Bricolage Grotesque', sans-serif;
+    /* font-weight: use value 200 to 800 */
     font-style: normal;
+    font-optical-sizing: auto;
+    font-variation-settings: "wdth" 100;
 	font-size: 100%; /* 10px */
 	line-height: 1.6em;
 	background: none;
@@ -35,17 +38,18 @@ footer {
 
 p {
 	display:block;
-    font-family: 'Menlo', monospace, sans-serif; font-weight:400; font-style:normal;
+    font-weight:400;
+    font-style:normal;
 	margin: 0.8em 0 1.6em;
     line-height:1.6em;
 }
 
-h1 {font-size: 2.1em; font-weight: bold; line-height: 1.2em; letter-spacing:0.1em; padding-bottom: 0.5em;}
-h2 {font-size: 1.8em; font-weight: bold;}
-h3 {font-size: 1.5em; font-weight: normal; line-height: 1.2em;}
-h4 {font-size: 1.2em; font-weight: normal;}
-h5 {font-size: 1.0em; font-weight: bold;}
-h6 {font-size: 0.875em; font-weight: normal;}
+h1 {font-size: 3.0em; font-weight: 800; line-height: 1.2em; letter-spacing:0.1em; padding-bottom: 0.5em;}
+h2 {font-size: 2.5em; font-weight: 600;}
+h3 {font-size: 2.0em; font-weight: 400; line-height: 1.2em;}
+h4 {font-size: 1.2em; font-weight: 600;}
+h5 {font-size: 1.2em; font-weight: 600;}
+h6 {font-size: 1.0em; font-weight: 500;}
 
 a,a:link,a:visited {
         color: inherit; background-color: #fffbeb; text-decoration:none;
@@ -247,7 +251,7 @@ span.swiper-pagination-bullet.swiper-pagination-bullet-active, span.swiper-pagin
     border: 1px solid #000;
     border-radius: 1.6em;
     box-shadow: inset 2px 2px Tan;
-    padding-left: 0.45em;
+    padding-left: 0.58em;
     font-size: 1.0em;
     height: 1.6em;
     width: 1.6em;
